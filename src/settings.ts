@@ -371,6 +371,15 @@ export class ConvertToMarkdownSettingTab extends PluginSettingTab {
         })
       );
 
+    new Setting(containerEl)
+      .setName("Buy me a coffee")
+      .setDesc("Convert to Markdown is free and built by one person. If it saves you time, a coffee helps keep it going.")
+      .addButton((btn) =>
+        btn.setButtonText("Buy me a coffee").onClick(() => {
+          window.open("https://buymeacoffee.com/notenerd", "_blank");
+        })
+      );
+
     new Setting(containerEl).setName("Related plugins").setHeading();
     containerEl.createEl("p", {
       text: "Other community plugins that pair well with Convert to Markdown.",
